@@ -20,10 +20,10 @@
     --code: rgba(63, 208, 201, .12); --ocean: #0d2a52; --land: #2fa58f; --land-hi: #f5b84b;
   }
   * { box-sizing: border-box; }
-  .games-foot { text-align: center; margin: 18px 0 8px; }
-  .games-foot a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--muted); text-decoration: none; font-weight: 600; transition: color .15s, border-color .15s; }
-  .games-foot a:hover, .games-foot a:focus-visible { color: var(--accent); border-color: var(--accent); }
-  .games-foot svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
+  .back-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--muted); text-decoration: none; font-weight: 600; transition: color .15s, border-color .15s; }
+  .back-link:hover, .back-link:focus-visible { color: var(--accent); border-color: var(--accent); }
+  .back-link { width: max-content; margin-bottom: 6px; }
+  .back-link svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
   html { background: var(--bg); }
   body {
     margin: 0; color: var(--text); min-height: 100vh;
@@ -173,6 +173,10 @@
 <body>
 <svg id="bgmap" viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
 <main>
+  <a class="back-link" href="https://bzjrdt2rzb-maker.github.io/Nr5-spielesammlung/" title="Zurück zur Spielesammlung">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    Spielesammlung
+  </a>
   <header class="hero">
     <div id="globeWrap"><canvas id="globe" aria-label="Drehender Globus"></canvas></div>
     <h1>Länder-Kilometer</h1>
@@ -273,12 +277,6 @@
     </details>
   </div>
 
-  <p class="games-foot">
-    <a href="https://bzjrdt2rzb-maker.github.io/Nr5-spielesammlung/">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>
-      Zur Spielesammlung
-    </a>
-  </p>
 </main>
 
 <script>
